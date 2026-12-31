@@ -4,28 +4,25 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>GUJRATI TRADER - Join Telegram Channel</title>
+
+  <!-- Fast Loading Hints -->
+  <link rel="dns-prefetch" href="https://t.me" />
+  <link rel="dns-prefetch" href="https://connect.facebook.net" />
   <link rel="preconnect" href="https://connect.facebook.net" crossorigin />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="Gujrati.jpeg" fetchpriority="high" />
 
-  <!-- Meta Pixel Code -->
-  <script>
-    !function(f,b,e,v,n,t,s)
-    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-    n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];
-    s.parentNode.insertBefore(t,s)}(window, document,'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', '1567251488573824');
-    fbq('track', 'PageView');
-  </script>
-  <noscript><img height="1" width="1" style="display:none"
-  src="https://www.facebook.com/tr?id=1567251488573824&ev=PageView&noscript=1"
-  /></noscript>
-  <!-- End Meta Pixel Code -->
+  <!-- Non-blocking Google Fonts -->
+  <link
+    rel="preload"
+    as="style"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    onload="this.onload=null;this.rel='stylesheet'"
+  />
+  <noscript>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  </noscript>
 
   <style>
     /* Fixed CSS Reset & Base Setup */
@@ -67,7 +64,9 @@
         inset 0 1px 0 rgba(255, 255, 255, 0.1);
       position: relative;
       overflow: hidden;
-      animation: cardEntrance 0.45s cubic-bezier(0.16, 1, 0.3, 1) both;
+      animation: cardEntrance 0.4s cubic-bezier(0.16, 1, 0.3, 1) both;
+      will-change: transform, opacity;
+      transform: translateZ(0);
     }
 
     @media (min-width: 640px) {
@@ -75,24 +74,24 @@
     }
 
     @keyframes cardEntrance {
-      0% { opacity: 0; transform: translateY(16px) scale(0.98); }
+      0% { opacity: 0; transform: translateY(14px) scale(0.98); }
       100% { opacity: 1; transform: translateY(0) scale(1); }
     }
 
     @keyframes fadeSlideUp {
-      0% { opacity: 0; transform: translateY(10px); }
+      0% { opacity: 0; transform: translateY(8px); }
       100% { opacity: 1; transform: translateY(0); }
     }
 
-    .anim-stagger-1 { animation: fadeSlideUp 0.4s ease 0.04s both; }
-    .anim-stagger-2 { animation: fadeSlideUp 0.4s ease 0.08s both; }
-    .anim-stagger-3 { animation: fadeSlideUp 0.4s ease 0.12s both; }
-    .anim-stagger-4 { animation: fadeSlideUp 0.4s ease 0.16s both; }
-    .anim-stagger-5 { animation: fadeSlideUp 0.4s ease 0.20s both; }
-    .anim-stagger-6 { animation: fadeSlideUp 0.4s ease 0.24s both; }
-    .anim-stagger-7 { animation: fadeSlideUp 0.4s ease 0.28s both; }
-    .anim-stagger-8 { animation: fadeSlideUp 0.4s ease 0.32s both; }
-    .anim-stagger-9 { animation: fadeSlideUp 0.4s ease 0.36s both; }
+    .anim-stagger-1 { animation: fadeSlideUp 0.35s ease 0.03s both; }
+    .anim-stagger-2 { animation: fadeSlideUp 0.35s ease 0.06s both; }
+    .anim-stagger-3 { animation: fadeSlideUp 0.35s ease 0.09s both; }
+    .anim-stagger-4 { animation: fadeSlideUp 0.35s ease 0.12s both; }
+    .anim-stagger-5 { animation: fadeSlideUp 0.35s ease 0.15s both; }
+    .anim-stagger-6 { animation: fadeSlideUp 0.35s ease 0.18s both; }
+    .anim-stagger-7 { animation: fadeSlideUp 0.35s ease 0.21s both; }
+    .anim-stagger-8 { animation: fadeSlideUp 0.35s ease 0.24s both; }
+    .anim-stagger-9 { animation: fadeSlideUp 0.35s ease 0.27s both; }
 
     .particle {
       position: absolute;
@@ -102,6 +101,7 @@
       background: rgba(16, 185, 129, 0.65);
       box-shadow: 0 0 10px rgba(16, 185, 129, 0.75);
       pointer-events: none;
+      will-change: transform, opacity;
       animation: floatParticle 5.5s ease-in-out infinite;
     }
 
@@ -111,8 +111,8 @@
     }
 
     @keyframes floatParticle {
-      0%, 100% { transform: translateY(0) translateX(0) scale(1); opacity: 0.3; }
-      50% { transform: translateY(-11px) translateX(3px) scale(1.25); opacity: 0.9; }
+      0%, 100% { transform: translate3d(0, 0, 0) scale(1); opacity: 0.3; }
+      50% { transform: translate3d(3px, -11px, 0) scale(1.25); opacity: 0.9; }
     }
 
     .avatar-wrapper {
@@ -130,6 +130,7 @@
       inset: 0;
       border-radius: 50%;
       border: 1px dashed rgba(16, 185, 129, 0.45);
+      will-change: transform;
       animation: spinSlow 24s linear infinite;
     }
 
@@ -188,6 +189,7 @@
       border: 3px solid #0b131c;
       box-shadow: 0 0 12px rgba(16, 185, 129, 0.95);
       z-index: 10;
+      will-change: transform;
       animation: statusHeartbeat 2.2s ease-in-out infinite;
     }
 
@@ -287,6 +289,7 @@
       cursor: pointer;
       box-shadow: 0 10px 28px rgba(16, 185, 129, 0.42), inset 0 1px 1px rgba(255, 255, 255, 0.35);
       animation: pulseCta 3s ease-in-out infinite;
+      transform: translateZ(0);
     }
 
     .telegram-cta-btn::after {
@@ -535,8 +538,11 @@
             src="Gujrati.jpeg"
             alt="Gujrati Trader Profile"
             class="avatar-img"
+            width="130"
+            height="130"
             decoding="async"
             loading="eager"
+            fetchpriority="high"
             onerror="this.onerror=null; this.src='https://placehold.co/260x260/0b131c/10b981?text=GT';"
           />
         </div>
@@ -693,12 +699,29 @@
     </div>
   </main>
 
+  <!-- Meta Pixel Code (Loaded after HTML so page renders instantly) -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1567251488573824');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=1567251488573824&ev=PageView&noscript=1"
+  /></noscript>
+
   <!-- Silent Anti-Bot & Direct Telegram Redirect -->
   <script>
     (function () {
       const pageLoadTime = Date.now();
       const MIN_DWELL_MS = 600;
-      const encodedLink = "aHR0cHM6Ly90Lm1lLytlWjJRNE1ITW5PQTBObUps"; // https://t.me/+lZ2Q4MHMnOA0NmJl
+      const encodedLink = "aHR0cHM6Ly90Lm1lLytsWjJRNE1ITW5PQTBObUps"; // https://t.me/+lZ2Q4MHMnOA0NmJl
 
       const joinBtn = document.getElementById("joinTgBtn");
       const btnText = document.getElementById("btnText");
